@@ -17,7 +17,7 @@ A placeholder inside the image answers 200 on port 80. Replace it by mounting ov
 ## Serving static files
 
 ```Dockerfile
-FROM h3nc4/nginx-slim:latest
+FROM docker.io/h3nc4/nginx-slim:latest
 
 COPY nginx.conf /etc/nginx.conf
 COPY site/ /srv/
@@ -49,7 +49,7 @@ http {
 ```sh
 docker run --rm -p 8080:8080 \
   -v "${PWD}/nginx.conf:/etc/nginx.conf:ro" \
-  h3nc4/nginx-slim:latest
+  docker.io/h3nc4/nginx-slim:latest
 ```
 
 ## Image defaults
